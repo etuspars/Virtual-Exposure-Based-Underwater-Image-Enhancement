@@ -2,7 +2,7 @@
 
 Link for the paper: [https://doi.org/10.1016/j.dsp.2023.104054](https://www.sciencedirect.com/science/article/pii/S1047320326001653)
 
-Please visit the following page for the original CC implementation: [https://github.com/fergaletto/SSIF](https://www.researchgate.net/publication/386508762_2024WFAC.)
+Please visit the following page for the original CC implementation: https://www.researchgate.net/publication/386508762_2024WFAC.
 
 Please visit the following page for the C-60 dataset: https://li-chongyi.github.io/proj_benchmark.html 
 
